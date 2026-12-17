@@ -164,3 +164,10 @@ address{font-style:normal;font-size:1.4rem;font-weight:600;color:var(--plum);lin
 }
 @media (prefers-reduced-motion:reduce){.bottle,.jelly-art span{animation:none}}
 .jelly .eyebrow{color:var(--plum)}
+/* gallery */
+.gallery{padding:5.5rem 0;background:var(--blush)}
+.gal-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin-top:2.4rem}
+.gal-grid figure{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:3/4}
+.gal-grid figure.g-wide{grid-column:span 2;aspect-ratio:auto}
+.gal-grid img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:900px){.gal-grid{grid-template-columns:1fr 1fr}.gal-grid figure.g-wide{grid-column:span 2;aspect-ratio:3/2}}

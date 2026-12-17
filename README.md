@@ -12,9 +12,9 @@ Live: https://corbancarroll-1.github.io/lindas-nails-demo/
 | Name, address, phone, 4.5★/366 | Google Maps / Birdeye |
 | Hours Mon–Fri 9:30–7, Sat 9:30–6, Sun closed | Birdeye listing; confirm on Google |
 | Jelly pedicure, SNS, technician Chloey | Google reviews |
-| All prices | **Samples** to replace with the salon's list |
+| Pedicure + manicure prices | Real, from the salon's printed menu (Google photo, Oct 2023); confirm they're current. Dip/acrylic/art prices are **samples** |
 | 15+ years | **Guess** from lead research |
-| Photos | **None yet**: illustrated polish bottles |
+| Photos | 4 client photos from the Google listing (Jul 2022 to Dec 2023); salon Instagram @lindanailsatx has more |
 
 Look: Italiana + Jost, plum / lacquer red / blush.
 
